@@ -1,6 +1,13 @@
 # Corporate_Data_Analyser
 This is a simple desktop app I built in Python for turning CSV or Excel files into summary tables and basic charts without opening heavy tools.
 
+How to run it
+
+Install the packages: pip install pandas matplotlib openpyxl
+
+Run the script: python corporate_analyzer.py
+
+
 What it does
 
 Opens a CSV, XLSX, or XLS file and shows how many rows, columns, and headings are inside.
@@ -17,10 +24,6 @@ pandas for reading files, grouping, and exporting
 matplotlib for charts
 openpyxl for writing Excel files
 
-How to run it
-
-Install the packages: pip install pandas matplotlib openpyxl
-Run the script: python corporate_analyzer.py
 
 Things to keep in mind
 
