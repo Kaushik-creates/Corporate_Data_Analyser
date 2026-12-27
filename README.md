@@ -5,7 +5,8 @@ A Python-based utility built to simplify reviewing and summarizing corporate dat
 ## Tutorial & Walkthrough
 
 Watch the step-by-step walkthrough on LinkedIn:  
-[Corporate Data Analyser — Tutorial Video](https://www.linkedin.com/posts/kaushikjain2004_dataanalysis-businessanalytics-python-activity-7538274442699874305-5bdT?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE-gtJIBw-A3s0ScBmrRhK84Np3IGxmzno0)
+[![Corporate Data Analyser Tutorial](Corporate_Data_Analyser.png.png)](https://www.linkedin.com/posts/kaushikjain2004_dataanalysis-businessanalytics-python-activity-7538274442699874305-5bdT?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE-gtJIBw-A3s0ScBmrRhK84Np3IGxmzno0)
+
 
 ## Overview
 
