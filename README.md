@@ -26,9 +26,3 @@ Watch the step-by-step walkthrough on LinkedIn:
 - Python 3.x installed on your system (tested on Windows)
 - Required project packages (see `requirements.txt` if present in the repository)
 
-### Installation
-
-```bash
-git clone [https://github.com/Kaushik-creates/Corporate_Data_Analyser.git](https://github.com/Kaushik-creates/Corporate_Data_Analyser.git)
-cd Corporate_Data_Analyser
-pip install -r requirements.txt
